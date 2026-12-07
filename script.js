@@ -22,6 +22,7 @@ const NUTRALLE = "55727";
 const MRSOLUCOES = "05448";
 const RESIVALESANTAFE = "49597";
 const CIBISANA = "73095";
+const LIMAEMATHEUSTRANSPORTES = "19503";
 
 btnLogin.addEventListener("click", function handleClick(event) {
   event.preventDefault();
@@ -45,21 +46,21 @@ btnLogin.addEventListener("click", function handleClick(event) {
   if (cnpj == AKGPOLIMEROS) {
     alert("Bem vindo!\nVocê será redirecionado ao seu painel de cliente.");
     window.open(
-      "https://bginformaticavinhedo.sharepoint.com/sites/AKGPOLIMEROS"
+      "https://bginformaticavinhedo.sharepoint.com/sites/AKGPOLIMEROS",
     );
     document.getElementById("cnpj").value = "";
   }
   if (cnpj == CORREADEOLIVEIRAREALESADVOGADOS) {
     alert("Bem vindo!\nVocê será redirecionado ao seu painel de cliente.");
     window.open(
-      "https://bginformaticavinhedo.sharepoint.com/sites/CORREADEOLIVEIRAREALESADVOGADOS"
+      "https://bginformaticavinhedo.sharepoint.com/sites/CORREADEOLIVEIRAREALESADVOGADOS",
     );
     document.getElementById("cnpj").value = "";
   }
   if (cnpj == DAMAMATERIAISDELIMPEZA) {
     alert("Bem vindo!\nVocê será redirecionado ao seu painel de cliente.");
     window.open(
-      "https://bginformaticavinhedo.sharepoint.com/sites/DAMAMATERIAISDELIMPEZA"
+      "https://bginformaticavinhedo.sharepoint.com/sites/DAMAMATERIAISDELIMPEZA",
     );
     document.getElementById("cnpj").value = "";
   }
@@ -81,7 +82,7 @@ btnLogin.addEventListener("click", function handleClick(event) {
   if (cnpj == JRBRINDES) {
     alert("Bem vindo!\nVocê será redirecionado ao seu painel de cliente.");
     window.open(
-      "https://bginformaticavinhedo.sharepoint.com/sites/J.R.BRINDES"
+      "https://bginformaticavinhedo.sharepoint.com/sites/J.R.BRINDES",
     );
     document.getElementById("cnpj").value = "";
   }
@@ -93,14 +94,14 @@ btnLogin.addEventListener("click", function handleClick(event) {
   if (cnpj == MADEIREIRAARUANA) {
     alert("Bem vindo!\nVocê será redirecionado ao seu painel de cliente.");
     window.open(
-      "https://bginformaticavinhedo.sharepoint.com/sites/MADEIREIRAARUANA0"
+      "https://bginformaticavinhedo.sharepoint.com/sites/MADEIREIRAARUANA0",
     );
     document.getElementById("cnpj").value = "";
   }
   if (cnpj == PAROQUIASAOCRISTOVAO) {
     alert("Bem vindo!\nVocê será redirecionado ao seu painel de cliente.");
     window.open(
-      "https://bginformaticavinhedo.sharepoint.com/sites/PAROQUIASAOCRISTVAO"
+      "https://bginformaticavinhedo.sharepoint.com/sites/PAROQUIASAOCRISTVAO",
     );
     document.getElementById("cnpj").value = "";
   }
@@ -112,7 +113,7 @@ btnLogin.addEventListener("click", function handleClick(event) {
   if (cnpj == POLYTECH) {
     alert("Bem vindo!\nVocê será redirecionado ao seu painel de cliente.");
     window.open(
-      "https://bginformaticavinhedo.sharepoint.com/sites/POLYTECH-PLASTICOSTECNICOS"
+      "https://bginformaticavinhedo.sharepoint.com/sites/POLYTECH-PLASTICOSTECNICOS",
     );
     document.getElementById("cnpj").value = "";
   }
@@ -124,7 +125,7 @@ btnLogin.addEventListener("click", function handleClick(event) {
   if (cnpj == UNIARTIMPORT) {
     alert("Bem vindo!\nVocê será redirecionado ao seu painel de cliente.");
     window.open(
-      "https://bginformaticavinhedo.sharepoint.com/sites/UNIARTIMPORT"
+      "https://bginformaticavinhedo.sharepoint.com/sites/UNIARTIMPORT",
     );
     document.getElementById("cnpj").value = "";
   }
@@ -146,14 +147,19 @@ btnLogin.addEventListener("click", function handleClick(event) {
   if (cnpj == RESIVALESANTAFE) {
     alert("Bem vindo!\nVocê será redirecionado ao seu painel de cliente.");
     window.open(
-      "https://bginformaticavinhedo.sharepoint.com/sites/ResidencialValeSantaFe"
+      "https://bginformaticavinhedo.sharepoint.com/sites/ResidencialValeSantaFe",
     );
     document.getElementById("cnpj").value = "";
   }
   if (cnpj == CIBISANA) {
     alert("Bem vindo!\nVocê será redirecionado ao seu painel de cliente.");
+    window.open("https://bginformaticavinhedo.sharepoint.com/sites/CIBISANA");
+    document.getElementById("cnpj").value = "";
+  }
+  if (cnpj == LIMAEMATHEUSTRANSPORTES) {
+    alert("Bem vindo!\nVocê será redirecionado ao seu painel de cliente.");
     window.open(
-      "https://bginformaticavinhedo.sharepoint.com/sites/CIBISANA"
+      "https://bginformaticavinhedo.sharepoint.com/sites/LIMAEMATHEUSTRANSPORTES",
     );
     document.getElementById("cnpj").value = "";
   }
